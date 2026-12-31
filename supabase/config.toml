@@ -1,0 +1,6 @@
+project_id = "auto-gc"
+# Both functions check their own credentials (agent key, Twilio signature).
+[functions.mcp]
+verify_jwt = false
+[functions.messaging]
+verify_jwt = false
